@@ -1,0 +1,7 @@
+# Allow assets to load normally
+
+/assets/*    /assets/:splat   200
+
+# Serve 404.html for all unknown paths
+
+/*           /404.html        404

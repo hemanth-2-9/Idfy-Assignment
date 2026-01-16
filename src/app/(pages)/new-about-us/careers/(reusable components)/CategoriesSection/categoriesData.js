@@ -1,0 +1,58 @@
+export const categoriesData = [
+  {
+    id: 1,
+    title: "Business Delivery",
+    rolesOpen: "0",
+    image: "/new-assets/categoryBusiness.jpg", 
+    link: "/jobs/design",
+  },
+  {
+    id: 2,
+    title: "Finance and Accounts",
+    rolesOpen: "0",
+    image: "/new-assets/categoryFinance.jpg",
+    link: "/jobs/fintech",
+  },
+  {
+    id: 3,
+    title: "Human Resource",
+    rolesOpen: "0",
+    image: "/new-assets/categoryHR.jpg",
+    link: "/jobs/hosting",
+  },
+  {
+    id: 4,
+    title: "Market Development",
+    rolesOpen: "0",
+    image: "/new-assets/categoryMarketDev.jpg",
+    link: "/jobs/hosting",
+  },
+  {
+    id: 5,
+    title: "Marketing",
+    rolesOpen: "0",
+    image: "/new-assets/categoryMarketing.jpg",
+    link: "/jobs/hosting",
+  },
+  {
+    id: 6,
+    title: "Product",
+    rolesOpen: "0",
+    image: "/new-assets/categoryProduct.jpg",
+    link: "/jobs/hosting",
+  },
+  {
+    id: 7,
+    title: "Proposition",
+    rolesOpen: "0",
+    image: "/new-assets/categoryProposition.jpg",
+    link: "/jobs/hosting",
+  },
+  {
+    id: 8,
+    title: "Technology",
+    rolesOpen: "0",
+    image: "/new-assets/categoryTechnology.jpg",
+    link: "/jobs/hosting",
+  },
+];
